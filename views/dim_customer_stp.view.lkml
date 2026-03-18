@@ -1,6 +1,7 @@
 view: dim_customer_stp {
   sql_table_name: `salesengineering-2022.PROCESSED_GOLD.DIM_CUSTOMER_STP` ;;
 
+
   dimension_group: accountopeneddate {
     type: time
     timeframes: [raw, date, week, month, quarter, year]

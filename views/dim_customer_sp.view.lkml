@@ -1,5 +1,7 @@
 view: dim_customer_sp {
+
   sql_table_name: `salesengineering-2022.PROCESSED_GOLD.DIM_CUSTOMER_SP` ;;
+
 
   dimension_group: accountopeneddate {
     type: time

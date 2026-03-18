@@ -1,6 +1,7 @@
 view: dim_stockitem {
   sql_table_name: `salesengineering-2022.PROCESSED_GOLD.DIM_STOCKITEM` ;;
 
+
   dimension: brand {
     type: string
     sql: ${TABLE}.BRAND ;;

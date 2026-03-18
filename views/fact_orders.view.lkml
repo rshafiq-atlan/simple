@@ -1,6 +1,7 @@
 view: fact_orders {
   sql_table_name: `salesengineering-2022.PROCESSED_GOLD.FACT_ORDERS` ;;
 
+
   dimension: customerid {
     type: number
     value_format_name: id
